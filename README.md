@@ -16,7 +16,7 @@ I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I 
 
 ## Drones with Fusion
 
-I joined Fusion Tech AASTMT, the academy's UAV team, in February 2026. I pilot the test flights, help build and repair the drones, and helped set up a Raspberry Pi with an Intel RealSense camera after the team's Jetson boards burned out.
+I joined Fusion Tech AASTMT, the academy's UAV team, in February 2026. I'm the test pilot and the safety pilot for autonomous flights. I also help build and repair the drones, and I helped set up a Raspberry Pi with an Intel RealSense camera after the team's Jetson boards burned out.
 
 | Result | Event | Date |
 | --- | --- | --- |
@@ -36,7 +36,9 @@ I joined Fusion Tech AASTMT, the academy's UAV team, in February 2026. I pilot t
 
 ### The repair I'm most proud of
 
-At ICMTC, the ports on our Cube flight controller burned out and the telemetry signal was weak. One of our leads and I kept suggesting ideas until the team found one that worked: power the Cube through a cut USB-C cable and a step-down converter, fed from the speed controllers. The drone climbed to about 50 m and came back.
+Just before ICMTC, our drone flipped in the air and fell on its Cube flight controller. The spare acrylic body broke into pieces, the landing gear was gone, and the Cube lost a second port. One had already failed earlier.
+
+We went back to our cracked carbon fibre frame. One of our leads and I kept suggesting ideas until the team found one that worked: power the Cube through a cut USB-C cable and a step-down converter, fed from the speed controllers. The drone climbed to about 50 m and came back, and we finished 5th.
 
 ## Also
 
