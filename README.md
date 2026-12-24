@@ -1,32 +1,33 @@
-# Hi, I'm Mohamed
+<p><img src="assets/header.svg" width="100%" alt="Mohamed El Tarabishy. The Alexandria waterline, with a Fusion Tech drone in the air and the Sobek ROV exploring sunken columns below."></p>
 
-Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I want to work on AI systems: the software and infrastructure that train and run large models.
+I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I want to work on AI systems: the software and infrastructure that train and run large models.
 
-![Java](https://img.shields.io/badge/Java-30363d?style=flat-square&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-30363d?style=flat-square&logo=cplusplus&logoColor=white)
-![Git](https://img.shields.io/badge/Git-30363d?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-30363d?style=flat-square&logo=github&logoColor=white)
+## Teams
 
-## Now
-
-- **Sobek ROV:** software subteam for an underwater vehicle
-- **Fusion Tech AASTMT:** UAV team, building and flying competition drones
+- **Sobek ROV:** software subteam for an underwater vehicle, since October 2026
+- **Fusion Tech AASTMT:** a UAV team that builds and flies competition drones, since February 2026
 - **Competitive programming:** problem solving in C++, working toward ECPC
-- **Next to learn:** Python, then GPU programming with CUDA
 
-## Projects
+## Project
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Vehicle Rental System](https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system) | Desktop app for a rental office. Each vehicle type has its own price rule, and the data is saved between runs. | Java, Swing |
+<table>
+<tr>
+<td width="50%"><a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system"><img src="assets/vehicle-rental-system.svg" width="100%" alt="Vehicle Rental System cover: a car, a bike and a truck, each with its own price rule"></a></td>
+<td width="50%"><b><a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system">Vehicle Rental System</a></b><br>A Java Swing desktop app for a rental office. Each vehicle type prices itself, and the data is saved between runs.</td>
+</tr>
+</table>
 
-## Competition results with Fusion
+## Results with Fusion
 
 | Result | Event | Date |
 | --- | --- | --- |
 | 3rd place and Best Team Spirit Award | MARVL drone league, AASTMT | May 2026 |
 | 5th place, UAV Challenge | ICMTC 2026, Military Technical College, Cairo | July 2026 |
 
+## Learning
+
+I write Java and C++ today. Python is next, then GPU programming with CUDA. I'm also attending Tech Industry Unlocked at ICT Hub Egypt.
+
 ## Contact
 
-[LinkedIn: mohamed-el-tarabishy](https://www.linkedin.com/in/mohamed-el-tarabishy)
+[Mohamed El Tarabishy on LinkedIn](https://www.linkedin.com/in/mohamed-el-tarabishy)
