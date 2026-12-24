@@ -3,13 +3,7 @@
 <img src="assets/header.svg" width="100%" alt="Mohamed El Tarabishy. The Alexandria waterline, with a Fusion Tech drone in the air and the Sobek ROV exploring sunken columns below.">
 </picture></p>
 
-I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I want to work on AI systems: the software and infrastructure that train and run large models.
-
-## Teams
-
-- **Sobek ROV:** software subteam for an underwater vehicle, since October 2026
-- **Fusion Tech AASTMT:** a UAV team that builds and flies competition drones, since February 2026
-- **Competitive programming:** problem solving in C++, working toward ECPC
+I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I want to work on AI systems: the software and infrastructure that train and run large models. I write Java and C++ today, and I test and repair real drones with my university team.
 
 ## Project
 
@@ -20,16 +14,36 @@ I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I 
 </tr>
 </table>
 
-## Results with Fusion
+## Drones with Fusion
+
+I joined Fusion Tech AASTMT, the academy's UAV team, in February 2026. I pilot the test flights, help build and repair the drones, and helped set up a Raspberry Pi with an Intel RealSense camera after the team's Jetson boards burned out.
 
 | Result | Event | Date |
 | --- | --- | --- |
-| 3rd place and Best Team Spirit Award | MARVL drone league, AASTMT | May 2026 |
+| 3rd place and Best Team Spirit Award | MARVL drone league, AASTMT, New Alamein | May 2026 |
 | 5th place, UAV Challenge | ICMTC 2026, Military Technical College, Cairo | July 2026 |
 
-## Learning
+<table>
+<tr>
+<td colspan="3"><img src="assets/fusion/marvl-awards.jpg" width="100%" alt="The Fusion team holding a drone and two certificates"><br>May: 3rd place and Best Team Spirit at MARVL</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><img src="assets/fusion/broken-arm.jpg" width="100%" alt="The quadcopter on the floor with one arm broken off"><br>February: a broken arm in the lab</td>
+<td width="33%" valign="top"><img src="assets/fusion/take-off.webp" width="100%" alt="The team's drone taking off on the AASTMT campus"><br>July: a test flight on campus</td>
+<td width="33%" valign="top"><img src="assets/fusion/icmtc-team.jpg" width="100%" alt="The Fusion team standing on the runway behind their quadcopter"><br>July: the team at ICMTC</td>
+</tr>
+</table>
 
-I write Java and C++ today. Python is next, then GPU programming with CUDA. I'm also attending Tech Industry Unlocked at ICT Hub Egypt.
+### The repair I'm most proud of
+
+At ICMTC, the ports on our Cube flight controller burned out and the telemetry signal was weak. One of our leads and I kept suggesting ideas until the team found one that worked: power the Cube through a cut USB-C cable and a step-down converter, fed from the speed controllers. The drone climbed to about 50 m and came back.
+
+## Also
+
+- **Sobek ROV:** software subteam for an underwater vehicle, since October 2026
+- **MATE ROV Egypt 2026:** volunteer organizer. I registered teams, collected signed papers and managed access to the pool.
+- **Competitive programming:** problem solving in C++, working toward ECPC
+- **Learning next:** Python, then GPU programming with CUDA. I'm also attending Tech Industry Unlocked at ICT Hub Egypt.
 
 ## Contact
 
