@@ -45,7 +45,7 @@ We went back to our cracked carbon fibre frame. One of our leads and I kept sugg
 - **Sobek ROV:** software subteam for an underwater vehicle, since October 2026
 - **MATE ROV Egypt 2026:** volunteer organizer. I registered teams, collected signed papers and managed access to the pool.
 - **Competitive programming:** problem solving in C++, working toward ECPC
-- **Learning next:** Python, then GPU programming with CUDA. I'm also attending Tech Industry Unlocked at ICT Hub Egypt.
+- **Learning next:** Python, machine learning and deep learning. I chose the AI path in Tech Industry Unlocked at ICT Hub Egypt. After that, GPU programming with CUDA.
 
 ## Contact
 
