@@ -5,12 +5,16 @@
 
 I'm a Computer Science student at AASTMT in Alexandria, Egypt, class of 2029. I want to work on AI systems: the software and infrastructure that train and run large models. I write Java and C++ today, and I test and repair real drones with my university team.
 
-## Project
+## Projects
 
 <table>
 <tr>
 <td width="50%"><a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system"><img src="assets/vehicle-rental-system.svg" width="100%" alt="Vehicle Rental System cover: a car, a bike and a truck, each with its own price rule"></a></td>
 <td width="50%"><b><a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system">Vehicle Rental System</a></b><br>A Java Swing desktop app for a rental office. Each vehicle type prices itself, and the data is saved between runs.<br><br><a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system#vehicle-rental-system">Watch the demo</a> or <a href="https://github.com/Mohamed-El-Tarabishy/vehicle-rental-system/releases/latest">download version 1.0</a>.</td>
+</tr>
+<tr>
+<td width="50%"><a href="https://github.com/Mohamed-El-Tarabishy/traffic-light-controller"><img src="assets/traffic-light-controller.png" width="100%" alt="Traffic Light Controller cover: three chips connected to a traffic light"></a></td>
+<td width="50%"><b><a href="https://github.com/Mohamed-El-Tarabishy/traffic-light-controller">Traffic Light Controller</a></b><br>A traffic light on a breadboard with no code: a 555 clock, two flip-flops and two AND gates.<br><br><a href="https://github.com/Mohamed-El-Tarabishy/traffic-light-controller#traffic-light-controller">Watch it run</a> or <a href="https://github.com/Mohamed-El-Tarabishy/traffic-light-controller/blob/main/docs/report.pdf">read the report</a>.</td>
 </tr>
 </table>
 
